@@ -14,12 +14,12 @@ set interfaces openvpn vtun9 firewall out name RAN_OUT
 set interfaces openvpn vtun9 mode site-to-site
 set interfaces openvpn vtun9 protocol udp
 
-set interfaces openvpn vtun9 local-port 1194
+set interfaces openvpn vtun9 local-port 1195
 set interfaces openvpn vtun9 local-address 192.168.255.1
 set interfaces openvpn vtun9 remote-address 192.168.255.2
 
 set interfaces openvpn vtun9 remote-host <FQDN of Site B>
-set interfaces openvpn vtun9 remote-port 1194
+set interfaces openvpn vtun9 remote-port 1195
 
 set interfaces openvpn vtun9 shared-secret-key-file /config/openvpn/shared.key
 ```
@@ -34,12 +34,12 @@ set interfaces openvpn vtun9 firewall out name RAN_OUT
 set interfaces openvpn vtun9 mode site-to-site
 set interfaces openvpn vtun9 protocol udp
 
-set interfaces openvpn vtun9 local-port 1194
+set interfaces openvpn vtun9 local-port 1195
 set interfaces openvpn vtun9 local-address 192.168.255.2
 set interfaces openvpn vtun9 remote-address 192.168.255.1
 
 set interfaces openvpn vtun9 remote-host <FQDN of Site A>
-set interfaces openvpn vtun9 remote-port 1194
+set interfaces openvpn vtun9 remote-port 1195
 
 set interfaces openvpn vtun9 shared-secret-key-file /config/openvpn/shared.key
 ```
